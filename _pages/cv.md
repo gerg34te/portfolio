@@ -11,47 +11,34 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+I am studying Civil Engineering at Cornell University. I am interested in the Transportation, Construction, and Management subfields of Civil Engineering.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Civil Engineering*  
+  Graduation: May, 2029
+- **University of California, Irvine**
+  *Bachelor of Science in Biomedical Engineering*
+  September, 2025 - June, 2026
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Software:** SolidWorks
+- **Programming:** Python, C++
+- **Tools:** 3D Printing, Laser Cutting, Soldering, Electronics Assembly  
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
-
----
-
-## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
-
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
-
----
-
-## Extracurricular Activities
-- Member of a club or project team  
+- **Mock Business Pitch**
+  *Designed, built, and pitched an automatic temperature controlled fan to the investor panel. Organized weekly meetings with group of 4, researched & pitched on financial market of fans. Programmed using Arduino IDE and C++, wired & assembled electronics, troubleshooted & tested prototype.*
+- **Microfluidics Chip**
+  *Designed and built a microfluidic device performing the autonomous detection of an unknown concentration of fluorescein dye, used for the diagnosis of dry-eye disease. Devised & troubleshooted C++ code using Arduino to receive RGB light, determine green light concentration, and output concentration using LEDs, & executed soldering and wiring.*
+- **RC Rover**:  
+  *Designed and built an autonomous rover that traverses a given obstacle course. Developed budgeting, manufacturing (soldering, assembly, 3D printing, CAD) & testing skills.*  
 
 ---
 
