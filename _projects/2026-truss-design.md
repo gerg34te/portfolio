@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Bridge Design
+title: Truss Design
 description: Developing a Suitable Truss Design
 technologies:
   - MATLAB
