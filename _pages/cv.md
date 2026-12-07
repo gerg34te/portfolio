@@ -19,8 +19,8 @@ I am studying Civil Engineering at Cornell University. I am interested in the Tr
 - **Cornell University**  
   *Bachelor of Science in Civil Engineering*  
   Graduation: May, 2029
-- **University of California, Irvine**
-  *Bachelor of Science in Biomedical Engineering*
+- **University of California, Irvine**  
+  *Bachelor of Science in Biomedical Engineering*  
   September, 2025 - June, 2026
 
 ---
