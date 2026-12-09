@@ -12,10 +12,10 @@ imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(
 
 ## Project Report
 
-[View Truss Design Project (PDF)]({{ '/assets/pdfs/truss-design.pdf' | relative_url }})
+[View Truss Design Project (PDF)]({{ '/assets/truss-design.pdf' | relative_url }})
 
 <iframe
-  src="{{ '/assets/pdfs/truss-design.pdf' | relative_url }}"
+  src="{{ '/assets/truss-design.pdf' | relative_url }}"
   width="100%"
   height="700px">
 </iframe>
