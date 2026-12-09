@@ -14,3 +14,9 @@ imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(
 
 [View Truss Design Project (PDF)]({{ '/assets/pdfs/truss-design.pdf' | relative_url }})
 
+<iframe
+  src="{{ '/assets/pdfs/truss-design.pdf' | relative_url }}"
+  width="100%"
+  height="700px">
+</iframe>
+
